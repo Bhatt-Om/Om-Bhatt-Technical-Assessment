@@ -1,0 +1,5 @@
+node_modules
+.env
+generated-pdfs
+uploads
+.DS_Store

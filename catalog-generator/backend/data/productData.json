@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "name": "Bellisima Azura",
+    "full_path": "https://picsum.photos/600/800?random=1",
+    "sku": "SKU001",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=2",
+      "https://picsum.photos/600/800?random=3"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Marble White",
+    "full_path": "https://picsum.photos/600/800?random=4",
+    "sku": "SKU002",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=5",
+      "https://picsum.photos/600/800?random=6"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Royal Beige",
+    "full_path": "https://picsum.photos/600/800?random=7",
+    "sku": "SKU003",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=8",
+      "https://picsum.photos/600/800?random=9"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Royal Black",
+    "full_path": "https://picsum.photos/600/800?random=10",
+    "sku": "SKU004",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=11",
+      "https://picsum.photos/600/800?random=12"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Italian Grey",
+    "full_path": "https://picsum.photos/600/800?random=13",
+    "sku": "SKU005",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=14",
+      "https://picsum.photos/600/800?random=15"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Ocean Blue",
+    "full_path": "https://picsum.photos/600/800?random=16",
+    "sku": "SKU006",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=17",
+      "https://picsum.photos/600/800?random=18"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Forest Green",
+    "full_path": "https://picsum.photos/600/800?random=19",
+    "sku": "SKU007",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=20",
+      "https://picsum.photos/600/800?random=21"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Classic White",
+    "full_path": "https://picsum.photos/600/800?random=22",
+    "sku": "SKU008",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=23",
+      "https://picsum.photos/600/800?random=24"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Imperial Gold",
+    "full_path": "https://picsum.photos/600/800?random=25",
+    "sku": "SKU009",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=26",
+      "https://picsum.photos/600/800?random=27"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Silver Stone",
+    "full_path": "https://picsum.photos/600/800?random=28",
+    "sku": "SKU010",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=29",
+      "https://picsum.photos/600/800?random=30"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Venice Grey",
+    "full_path": "https://picsum.photos/600/800?random=31",
+    "sku": "SKU011",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=32",
+      "https://picsum.photos/600/800?random=33"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Pearl White",
+    "full_path": "https://picsum.photos/600/800?random=34",
+    "sku": "SKU012",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 1,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "https://picsum.photos/600/800?random=35",
+      "https://picsum.photos/600/800?random=36"
+    ]
+  }
+]
